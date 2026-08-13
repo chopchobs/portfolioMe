@@ -8,7 +8,7 @@
 ## 1. ตัวตน / Hero
 
 - **ชื่อ:** Nattapon Sopontanapat
-- **ตำแหน่ง:** Junior Full-Stack Developer
+- **ตำแหน่ง:** Full-Stack Developer
 - **ที่อยู่:** Phetchabun, Thailand
 - **โทร:** 091-0303399
 - **อีเมล:** chopchat.dev@gmail.com

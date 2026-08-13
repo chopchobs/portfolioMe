@@ -3,7 +3,7 @@
 > เอกสารส่งต่อสำหรับ agent/เซสชันใหม่ อ่านอันนี้ก่อนเริ่มงานต่อ
 
 ## 1. โปรเจกต์นี้คืออะไร
-เว็บ portfolio หน้าเดียว (single-page scroll) ธีม **Anthropic (ivory + clay)** ของ Junior Full-Stack Developer
+เว็บ portfolio หน้าเดียว (single-page scroll) ธีม **Anthropic (ivory + clay)** ของ Full-Stack Developer
 - **Live:** https://nattapon-dev.vercel.app
 - **Repo:** https://github.com/chopchobs/portfolioMe (branch `main`, auto-deploy บน Vercel)
 - **สเปกเต็ม:** `CLAUDE.md` · **ข้อมูลจริง:** `PROFILE-DATA.md` + `content/*`

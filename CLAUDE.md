@@ -2,7 +2,7 @@
 
 > คู่มือนี้ให้ Claude Code อ่านเป็น context หลักก่อนลงมือ scaffold เว็บ portfolio
 > เป้าหมาย: single-page portfolio ธีม **Anthropic (ivory + clay)** deploy บน Vercel
-> เจ้าของ: Nattapon Sopontanapat (Junior Full-Stack Developer)
+> เจ้าของ: Nattapon Sopontanapat (Full-Stack Developer)
 
 ---
 
@@ -137,7 +137,7 @@ portfolioMe/
 
 **profile.ts**
 - name: "Nattapon Sopontanapat"
-- role: "Junior Full-Stack Developer"
+- role: "Full-Stack Developer"
 - location: "Phetchabun, Thailand"
 - email: "chopchat.dev@gmail.com" · phone: "091-0303399"
 - github: `TODO` · linkedin: `TODO`  ← เจ้าของยังไม่ให้ URL

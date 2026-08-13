@@ -1,6 +1,6 @@
 export const profile = {
   name: "Nattapon Sopontanapat",
-  role: "Junior Full-Stack Developer",
+  role: "Full-Stack Developer",
   location: "Phetchabun, Thailand",
   email: "chopchat.dev@gmail.com",
   phone: "091-0303399",
