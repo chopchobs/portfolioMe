@@ -33,7 +33,7 @@ export default function OpengraphImage() {
             fontWeight: 600,
           }}
         >
-          Open to work
+          {profile.status}
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>

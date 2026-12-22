@@ -75,7 +75,7 @@ export function Hero() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-clay" />
             </span>
             <span className="text-xs font-medium text-slate">
-              Open to work
+              {profile.status}
             </span>
           </motion.div>
 

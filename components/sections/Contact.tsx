@@ -18,8 +18,8 @@ export function Contact() {
 
         <Reveal>
           <p className="max-w-2xl text-lg text-slate">
-            Open to work opportunities and always happy to talk shop. Reach out
-            and I&apos;ll get back to you.
+            Always happy to talk shop about RPA, automation or web development.
+            Reach out and I&apos;ll get back to you.
           </p>
 
           <div className="mt-10 grid gap-4 sm:grid-cols-3">
