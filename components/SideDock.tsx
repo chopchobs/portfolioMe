@@ -1,12 +1,13 @@
 "use client";
 
-import { Home, User, Briefcase, FolderGit2, Mail } from "lucide-react";
+import { Home, User, Bot, Briefcase, FolderGit2, Mail } from "lucide-react";
 import { useActiveSection } from "@/lib/useActiveSection";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 const items = [
   { id: "hero", label: "Home", Icon: Home },
   { id: "about", label: "About", Icon: User },
+  { id: "ai-agents", label: "AI agents", Icon: Bot },
   { id: "experience", label: "Experience", Icon: Briefcase },
   { id: "projects", label: "Projects", Icon: FolderGit2 },
   { id: "contact", label: "Contact", Icon: Mail },
@@ -20,7 +21,7 @@ export function SideDock() {
   return (
     <nav
       aria-label="Section navigation"
-      className="fixed bottom-4 left-1/2 z-50 flex -translate-x-1/2 flex-row gap-1 rounded-full border border-border bg-bg/80 p-2 backdrop-blur md:bottom-auto md:left-auto md:right-4 md:top-1/2 md:translate-x-0 md:-translate-y-1/2 md:flex-col"
+      className="fixed bottom-4 left-1/2 z-50 flex -translate-x-1/2 flex-row gap-0.5 rounded-full border border-border bg-bg/80 p-2 backdrop-blur md:bottom-auto md:left-auto md:right-4 md:top-1/2 md:translate-x-0 md:-translate-y-1/2 md:flex-col md:gap-1"
     >
       {items.map(({ id, label, Icon }) => {
         const isActive = active === id;

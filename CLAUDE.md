@@ -96,6 +96,7 @@ portfolioMe/
 │   ├── sections/
 │   │   ├── Hero.tsx
 │   │   ├── About.tsx
+│   │   ├── Agents.tsx
 │   │   ├── Experience.tsx
 │   │   ├── Projects.tsx
 │   │   └── Contact.tsx
@@ -108,7 +109,8 @@ portfolioMe/
 │   ├── profile.ts          # ชื่อ, ตำแหน่ง, ติดต่อ, socials, tagline
 │   ├── skills.ts           # tech stack แยกหมวด
 │   ├── projects.ts         # array 4 โปรเจกต์ (ดูข้อ 5)
-│   └── experience.ts       # work + education
+│   ├── experience.ts       # work + education
+│   └── agents.ts           # ทีม AI agent (section RPA & AI)
 ├── lib/
 │   └── useActiveSection.ts # IntersectionObserver hook ไว้ไฮไลต์ dock
 ├── public/
@@ -123,6 +125,7 @@ portfolioMe/
 
 1. **Hero** — ชื่อใหญ่ (serif), ตำแหน่ง, tagline สั้น, ปุ่ม clay "View my work" + "Download resume", glow blob อ่อนๆ ด้านหลัง (subtle, ไม่ฉูดฉาด)
 2. **About** — My story 1–2 ย่อหน้า + Tech Stack (SkillPill แยกหมวด) + quick facts (experience, location, projects count, availability)
+   - **RPA & AI** (ต่อจาก About) — ทีม AI agent จาก `agents.ts`: intro, การ์ดทีม 3 ใบ, ประโยคปิด
 3. **Experience** — timeline แนวตั้ง: work experience + education (map จาก `experience.ts`)
 4. **Projects** — grid การ์ด (2 คอลัมน์ desktop, 1 mobile) จาก `projects.ts` แต่ละการ์ด: title, description, tech pills, ปุ่ม Live / GitHub. Featured 2 อันแรก (B2B, Helpwise) การ์ดใหญ่กว่า
 5. **Contact** — อีเมล, โทร, location, socials + ปุ่ม mailto (ไม่ต้องมี backend form; ถ้าจะทำ form ใช้ Formspree/Resend แต่ optional)
@@ -141,7 +144,7 @@ portfolioMe/
 - location: "Samut Sakhon, Thailand"
 - email: "chopchat.dev@gmail.com" · phone: "091-0303399"
 - github: `TODO` · linkedin: `TODO`  ← เจ้าของยังไม่ให้ URL
-- tagline: "I turn manual Excel and SAP work into Python automation, with a full-stack background in TypeScript, Next.js and PostgreSQL."
+- tagline: "I turn manual Excel and SAP work into Python automation, with a team of AI agents and a full-stack background."
 
 **skills.ts** (หมวด: AI & Agentic, Languages, Frontend, Backend & DB, DevOps & Testing, Security & Architecture — ดู PROFILE-DATA §3)
 

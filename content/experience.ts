@@ -17,6 +17,7 @@ export const experience: TimelineItem[] = [
       "Gather requirements directly with process users, mapping each manual step before automating it.",
       "Develop code-based RPA in Python to enter data from Excel into SAP.",
       "Automate Excel work to reduce manual searching and data handling.",
+      "Set up a team of AI agents in Claude Code, with reusable skills, hooks and templates, to support RPA development.",
     ],
   },
   {
