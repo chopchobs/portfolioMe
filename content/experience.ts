@@ -15,8 +15,9 @@ export const experience: TimelineItem[] = [
     kind: "work",
     points: [
       "Gather requirements directly with process users, mapping each manual step before automating it.",
-      "Develop code-based RPA in Python to enter data from Excel into SAP.",
-      "Automate Excel work to reduce manual searching and data handling.",
+      "Built an Excel tool for the planning team that compares tables and drafts emails with a click.",
+      "Built a Python bot for the warehouse that posts transactions in SAP and prints labels.",
+      "Now developing the next version, which starts when a file arrives and runs on its own.",
       "Set up a team of AI agents in Claude Code, with reusable skills, hooks and templates, to support RPA development.",
     ],
   },
