@@ -17,7 +17,7 @@
 - **รูปโปรไฟล์:** มีในเรซูเม่ (ชายสูท) — ส่งไฟล์รูปถ้าจะใช้บนเว็บ
 
 **Tagline:**
-I turn manual Excel and SAP work into Python automation, with a full-stack background in TypeScript, Next.js and PostgreSQL.
+I turn manual Excel and SAP work into Python automation, with a team of AI agents and a full-stack background.
 
 ---
 
@@ -100,7 +100,7 @@ RPA Engineer ที่คุยกับผู้ใช้งานเพื่�
 ## 5. Work Experience
 
 ### RPA Engineer — Cal-Comp Electronics (Thailand) — Oct 2026–Present
-เก็บขั้นตอนกับผู้ใช้งาน, พัฒนา code-based RPA ด้วย Python กรอกข้อมูลจาก Excel เข้า SAP, ลดการค้นหาและจัดการข้อมูลใน Excel
+เก็บขั้นตอนกับผู้ใช้งาน, พัฒนา code-based RPA ด้วย Python กรอกข้อมูลจาก Excel เข้า SAP, ลดการค้นหาและจัดการข้อมูลใน Excel, ตั้งทีม AI agent ใน Claude Code (skills, hooks, templates) มาช่วยงาน RPA
 
 ### Family Business Operation (Freelance / Manager) — 2022–Oct 2026
 จัดการ operations, procurement, financial records ของธุรกิจอะไหล่รถหนัก — ประสบการณ์ที่หล่อหลอม data-driven approach และความเข้าใจ supply chain จริง (feed เข้าโปรเจกต์ B2B)

@@ -38,6 +38,7 @@ export const metadata: Metadata = {
     "RPA Engineer",
     "Robotic Process Automation",
     "Python automation",
+    "AI agents",
     "Full-Stack Developer",
     "Next.js",
     "TypeScript",
@@ -88,6 +89,7 @@ const personJsonLd = {
   knowsAbout: [
     "Robotic Process Automation",
     "Python",
+    "AI agents",
     "Next.js",
     "TypeScript",
     "React",

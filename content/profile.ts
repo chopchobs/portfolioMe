@@ -13,7 +13,7 @@ export const profile = {
   // set to "/images/profile.jpg" when the photo is added; empty shows the initials placeholder
   image: "/images/profile.jpg",
   tagline:
-    "I turn manual Excel and SAP work into Python automation, with a full-stack background in TypeScript, Next.js and PostgreSQL.",
+    "I turn manual Excel and SAP work into Python automation, with a team of AI agents and a full-stack background.",
   story: [
     "If a job means copying data from Excel into SAP by hand, I would rather build a bot for it. That is my work as an RPA Engineer at Cal-Comp: I sit down with the people who run a process, gather their steps from the start, then automate it with Python.",
     "I came to RPA from full-stack development. I taught myself to build and ship four end-to-end platforms: a multi-tenant help desk SaaS, a B2B procurement system, an EV catalog CMS, and an e-commerce marketplace. You can explore all four below.",
