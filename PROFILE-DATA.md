@@ -100,7 +100,7 @@ RPA Engineer ที่คุยกับผู้ใช้งานเพื่�
 ## 5. Work Experience
 
 ### RPA Engineer — Cal-Comp Electronics (Thailand) — Oct 2026–Present
-เก็บขั้นตอนกับผู้ใช้งาน, พัฒนา code-based RPA ด้วย Python กรอกข้อมูลจาก Excel เข้า SAP, ลดการค้นหาและจัดการข้อมูลใน Excel, ตั้งทีม AI agent ใน Claude Code (skills, hooks, templates) มาช่วยงาน RPA
+เก็บขั้นตอนกับผู้ใช้งาน, ทำเครื่องมือ Excel ให้ทีม planning (เทียบตารางและร่างอีเมล), ทำบอท Python ให้คลังสินค้า (ลงรายการใน SAP และพิมพ์ label), กำลังทำเวอร์ชันถัดไปที่เริ่มทำงานเองเมื่อมีไฟล์เข้า, ตั้งทีม AI agent ใน Claude Code (skills, hooks, templates) มาช่วยงาน RPA
 
 ### Family Business Operation (Freelance / Manager) — 2022–Oct 2026
 จัดการ operations, procurement, financial records ของธุรกิจอะไหล่รถหนัก — ประสบการณ์ที่หล่อหลอม data-driven approach และความเข้าใจ supply chain จริง (feed เข้าโปรเจกต์ B2B)
