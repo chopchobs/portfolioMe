@@ -6,21 +6,31 @@ export type TimelineItem = {
   points: string[];
 };
 
-// Ordered most-recent first, leading with the work most relevant to a
-// development role.
+// Ordered most-recent first.
 export const experience: TimelineItem[] = [
   {
-    period: "Oct 2024 – Present",
+    period: "Oct 2026 – Present",
+    title: "RPA Engineer",
+    org: "Cal-Comp Electronics (Thailand)",
+    kind: "work",
+    points: [
+      "Gather requirements directly with process users, mapping each manual step before automating it.",
+      "Develop code-based RPA in Python to enter data from Excel into SAP.",
+      "Automate Excel work to reduce manual searching and data handling.",
+    ],
+  },
+  {
+    period: "Oct 2024 – Oct 2026",
     title: "Independent Study & Professional Development",
     org: "Self-directed",
     kind: "education",
     points: [
       "Intensive self-directed study of the PERN stack, Next.js App Router, Docker, system architecture, and security best practices.",
-      "Active contributor on GitHub with 519 contributions in the last year.",
+      "Designed, built and deployed the four platforms shown in Projects.",
     ],
   },
   {
-    period: "2022 – Present",
+    period: "2022 – Oct 2026",
     title: "Family Business Operation (Freelance / Manager)",
     org: "Heavy Vehicle Parts Business",
     kind: "work",

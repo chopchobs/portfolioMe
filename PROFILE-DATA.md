@@ -8,8 +8,8 @@
 ## 1. ตัวตน / Hero
 
 - **ชื่อ:** Nattapon Sopontanapat
-- **ตำแหน่ง:** Full-Stack Developer
-- **ที่อยู่:** Phetchabun, Thailand
+- **ตำแหน่ง:** RPA Engineer (Cal-Comp, ตั้งแต่ Oct 2026)
+- **ที่อยู่:** Samut Sakhon, Thailand
 - **โทร:** 091-0303399
 - **อีเมล:** chopchat.dev@gmail.com
 - **GitHub:** 🟡 (รอ URL จริง)
@@ -17,14 +17,14 @@
 - **รูปโปรไฟล์:** มีในเรซูเม่ (ชายสูท) — ส่งไฟล์รูปถ้าจะใช้บนเว็บ
 
 **Tagline:**
-Self-taught full-stack developer — TypeScript-first, production-grade apps ด้วย Next.js และ PERN stack
+I turn manual Excel and SAP work into Python automation, with a full-stack background in TypeScript, Next.js and PostgreSQL.
 
 ---
 
 ## 2. About / My Story
 
-Self-taught developer ที่เน้น clean code, observability และระบบที่ maintain ได้ระยะยาว
-ส่ง 4 แพลตฟอร์ม end-to-end (Helpwise, B2B procurement, EV catalog CMS, e-commerce marketplace)
+RPA Engineer ที่คุยกับผู้ใช้งานเพื่อเก็บขั้นตอนตั้งแต่แรก แล้ว automate ด้วย Python (กรอกข้อมูลจาก Excel เข้า SAP, ลดการค้นหาและจัดการข้อมูลใน Excel)
+ก่อนหน้านี้เป็น self-taught full-stack developer ส่ง 4 แพลตฟอร์ม end-to-end (Helpwise, B2B procurement, EV catalog CMS, e-commerce marketplace)
 โดยบังคับ strict type safety, CI/CD อัตโนมัติ และ RBAC ตั้งแต่วันแรก
 
 จุดต่าง: มีพื้นฐาน business operations (ธุรกิจครอบครัว) + ใช้ AI-augmented development (Claude Code, multi-agent, prompt engineering) เร่งงานโดยไม่ลดคุณภาพ architecture
@@ -38,6 +38,7 @@ Self-taught developer ที่เน้น clean code, observability และ�
 
 | หมวด | เทคโนโลยี |
 |---|---|
+| RPA & Automation | Robotic Process Automation (RPA), Python, Process Automation, Microsoft Excel |
 | AI & Agentic | Claude Code, AI Coding Agents (Subagents), Workflow Automation, Prompt Engineering |
 | Languages | JavaScript (ES6+), TypeScript, SQL, HTML5, CSS3 |
 | Frontend | React (Vite), Next.js (App Router), Tailwind CSS, Zustand, Framer Motion, Radix UI |
@@ -98,7 +99,10 @@ Self-taught developer ที่เน้น clean code, observability และ�
 
 ## 5. Work Experience
 
-### Family Business Operation (Freelance / Manager) — 2022–Present
+### RPA Engineer — Cal-Comp Electronics (Thailand) — Oct 2026–Present
+เก็บขั้นตอนกับผู้ใช้งาน, พัฒนา code-based RPA ด้วย Python กรอกข้อมูลจาก Excel เข้า SAP, ลดการค้นหาและจัดการข้อมูลใน Excel
+
+### Family Business Operation (Freelance / Manager) — 2022–Oct 2026
 จัดการ operations, procurement, financial records ของธุรกิจอะไหล่รถหนัก — ประสบการณ์ที่หล่อหลอม data-driven approach และความเข้าใจ supply chain จริง (feed เข้าโปรเจกต์ B2B)
 
 ### Internship Trainee (F&B) — Grand Mercure, Avani — 2020–2021
@@ -109,9 +113,9 @@ Self-taught developer ที่เน้น clean code, observability และ�
 ## 6. Education
 
 - **B.B.A. (International Program)** — Assumption University (ABAC), Bangkok — Graduated 2022
-- **Independent Study & Professional Development** — Oct 2024–Present
+- **Independent Study & Professional Development** — Oct 2024–Oct 2026
   - Full-Stack (PERN, Next.js App Router, Docker, System Architecture, Security)
-  - Continuous learning: GitHub 519 contributions ปีที่ผ่านมา
+  - ออกแบบ สร้าง และ deploy 4 แพลตฟอร์มใน Projects
 
 ---
 
@@ -119,7 +123,7 @@ Self-taught developer ที่เน้น clean code, observability และ�
 
 - **Email:** chopchat.dev@gmail.com
 - **Phone:** 091-0303399
-- **Location:** Phetchabun, Thailand
+- **Location:** Samut Sakhon, Thailand
 - **Languages:** Thai (Native), English (Intermediate)
 
 ---

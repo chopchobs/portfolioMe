@@ -5,6 +5,15 @@ export type SkillGroup = {
 
 export const skills: SkillGroup[] = [
   {
+    category: "RPA & Automation",
+    items: [
+      "Robotic Process Automation (RPA)",
+      "Python",
+      "Process Automation",
+      "Microsoft Excel",
+    ],
+  },
+  {
     category: "AI & Agentic Workflows",
     items: [
       "Claude Code",

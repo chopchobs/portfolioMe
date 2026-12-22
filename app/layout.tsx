@@ -35,6 +35,9 @@ export const metadata: Metadata = {
   authors: [{ name: profile.name, url: profile.github }],
   creator: profile.name,
   keywords: [
+    "RPA Engineer",
+    "Robotic Process Automation",
+    "Python automation",
     "Full-Stack Developer",
     "Next.js",
     "TypeScript",
@@ -70,15 +73,21 @@ const personJsonLd = {
   "@type": "Person",
   name: profile.name,
   jobTitle: profile.role,
+  worksFor: {
+    "@type": "Organization",
+    name: "Cal-Comp Electronics (Thailand)",
+  },
   url: siteUrl,
   email: `mailto:${profile.email}`,
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Phetchabun",
+    addressLocality: profile.city,
     addressCountry: "TH",
   },
   sameAs: [profile.github, profile.linkedin].filter(Boolean),
   knowsAbout: [
+    "Robotic Process Automation",
+    "Python",
     "Next.js",
     "TypeScript",
     "React",

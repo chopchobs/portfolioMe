@@ -2,7 +2,7 @@
 
 > คู่มือนี้ให้ Claude Code อ่านเป็น context หลักก่อนลงมือ scaffold เว็บ portfolio
 > เป้าหมาย: single-page portfolio ธีม **Anthropic (ivory + clay)** deploy บน Vercel
-> เจ้าของ: Nattapon Sopontanapat (Full-Stack Developer)
+> เจ้าของ: Nattapon Sopontanapat (RPA Engineer, พื้นฐาน Full-Stack)
 
 ---
 
@@ -137,11 +137,11 @@ portfolioMe/
 
 **profile.ts**
 - name: "Nattapon Sopontanapat"
-- role: "Full-Stack Developer"
-- location: "Phetchabun, Thailand"
+- role: "RPA Engineer"
+- location: "Samut Sakhon, Thailand"
 - email: "chopchat.dev@gmail.com" · phone: "091-0303399"
 - github: `TODO` · linkedin: `TODO`  ← เจ้าของยังไม่ให้ URL
-- tagline: "Self-taught full-stack developer — TypeScript-first, production-grade apps with Next.js and the PERN stack."
+- tagline: "I turn manual Excel and SAP work into Python automation, with a full-stack background in TypeScript, Next.js and PostgreSQL."
 
 **skills.ts** (หมวด: AI & Agentic, Languages, Frontend, Backend & DB, DevOps & Testing, Security & Architecture — ดู PROFILE-DATA §3)
 
@@ -155,7 +155,7 @@ portfolioMe/
 4. **E-Commerce Marketplace Platform** · live/github/api: `TODO`
    React (Vite), Node, Express, Postgres, Prisma, Cloudinary, Stripe, Zustand, Zod
 
-**experience.ts** — Family Business Operation (2022–Present), F&B Internship (2020–2021), B.B.A. ABAC (2022), Independent Study (2024–Present, GitHub 519 contributions)
+**experience.ts** — RPA Engineer at Cal-Comp (Oct 2026–Present), Family Business Operation (2022–Oct 2026), F&B Internship (2020–2021), B.B.A. ABAC (2022), Independent Study (Oct 2024–Oct 2026)
 
 > **`TODO` links:** ใส่ปุ่มไว้ก่อนแต่ disable/ซ่อนถ้ายังไม่มี URL — อย่าใส่ลิงก์ปลอม
 
